@@ -1,0 +1,6 @@
+applications:
+- name: agent-tanzu
+  buildpacks: 
+  - agent_buildpack
+  services:
+    - tia-gemini-adapter
